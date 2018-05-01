@@ -11,5 +11,5 @@ This is something I'm still coming up with. At the moment, everything is still u
 * Iterations act like sprints. They have a start date, but no end date.
 * Iterations have a planning process before everything. Everything needs to be planned before it can commence development.
 * Each iteration is planned as a project under the 'Project' section. Once we finish an iteration, everything in the iteration is complete or deferred, and the project will close.
-* Iterations will consist of tasks that flow between To-Do, In Progress, and complete.
-* Features will act like tags perhaps? (Will check)
+* Tasks will flow between To-Do, In Progress, and complete. Tasks that relate to development, issues and bugs will be created with the issue tracker and be tagged with a feature branch. Things that are relatively simple will appear as notes in the project board.
+* Features will be divided into feature branches.
