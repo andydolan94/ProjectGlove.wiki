@@ -6,9 +6,10 @@ Most concepts will use Scrum, and others will derive from it. In this case, this
 
 ## What is your 'Scrum-like' process then?
 
-This is something I am still coming up with. At the moment, everything is still up in the air and nothing is confirmed (including what I am writing here). I have a picture in my head around how I want to develop this, and as such I will try my best to describe in on this wiki page
+This is something I'm still coming up with. At the moment, everything is still up in the air and nothing is confirmed (including what I am writing here). I have a picture in my head around how I want to develop this, and as such I will try my best to describe in on this wiki page
 
 * Iterations act like sprints. They have a start date, but no end date.
 * Iterations have a planning process before everything. Everything needs to be planned before it can commence development.
-* Each iteration is planned as a project. Once we finish an iteration, everything in the iteration is complete or deferred, and the project will close.
-* Iterations will consist of features? (Start here)
+* Each iteration is planned as a project under the 'Project' section. Once we finish an iteration, everything in the iteration is complete or deferred, and the project will close.
+* Iterations will consist of tasks that flow between To-Do, In Progress, and complete.
+* Features will act like tags perhaps? (Will check)
