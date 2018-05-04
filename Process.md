@@ -8,8 +8,10 @@ Most concepts will use Scrum, and others will derive from it. In this case, this
 
 This is something I'm still coming up with. At the moment, everything is still up in the air and nothing is confirmed (including what I am writing here). I have a picture in my head around how I want to develop this, and as such I will try my best to describe in on this wiki page
 
-* Iterations act like sprints. They have a start date, but no end date.
-* Iterations have a planning process before everything. Everything needs to be planned before it can commence development.
-* Each iteration is planned as a project under the 'Project' section. Once we finish an iteration, everything in the iteration is complete or deferred, and the project will close.
-* Tasks will flow between To-Do, In Progress, and complete. Tasks that relate to development, issues and bugs will be created with the issue tracker and be tagged with a feature branch. Things that are relatively simple will appear as notes in the project board.
-* Features will be divided into feature branches.
+* There are no sprints, only milestones. Milestones will not necessarily have an end date (but they may depending on how far this gets developed).
+* Tasks are now checkboxes inside of issues. This makes it easier to know which tasks belong to what feature and/or pull request
+* Issues are either considered bugs, features or any kind of design/implementation. This keeps everything in one place.
+* Pull requests are made at the start when a branch is created. This is how branches are documented.
+* Pull requests and issues are unrelated on GitHub, however in context they can sometimes be related. A feature might gather enough attention to become a branch, and as such that branch will have a pull request associated with it.
+* Milestones indicate the version number of which we are aiming at.
+* Projects are used for roadmaps that contain any ideas that may be beneficial for the project. If an idea gathers enough incentive to be implemented, it will be promoted to an issue
